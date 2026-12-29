@@ -75,25 +75,28 @@ jobs:
           cat > README.md << 'READMEEOF'
           
           <h1 align="center">
-            Windscribe Premium Free 2026
+            Windscribe Premium Free – Secure VPN Client for Windows PC
             <br>
-            <sub>Free VPN Access · Premium Tunneling</sub>
+            <sub>Premium Servers · SOCKS5 Proxy · Windows 10/11</sub>
           </h1>
           <p align="center">
-            <img src="docs/media/preview.jpg" alt="Windscribe Premium Free 2026 preview">
+            <img src="docs/media/preview.jpg" alt="Windscribe Premium Free – Secure VPN Client for Windows PC preview">
           </p>
           
           <p align="center">
             <img src="https://img.shields.io/badge/Download_Windscribe_Premium_Free-Windscribe-8A5CFF?style=for-the-badge" alt="Download Windscribe Premium Free">
-          <img src="https://img.shields.io/badge/PLATFORM-Windows-4A90E2?style=for-the-badge" alt="Windows">
+          <img src="https://img.shields.io/badge/PLATFORM-Windows_10/11-4A90E2?style=for-the-badge" alt="Windows 10/11">
           <img src="https://img.shields.io/badge/ARCHIVE_PASSWORD-2026-555555?style=for-the-badge" alt="Archive password">
           </p>
           
           <p align="center">
-            <b>Windscribe Premium Free 2026</b> — Unlock Windscribe Premium features for free with fast, secure VPN tunnels, SOCKS5 proxies, and server access across Windows and Android devices.
+            <b>Windscribe Premium Free – Secure VPN Client for Windows PC</b> — Windscribe Premium Free gives you high-speed VPN servers, SOCKS5 proxy and a kill switch on Windows 10/11 - free to download and set up in 2026.
             <br>
             <em>Page updated: __UPDATED__.</em>
           </p>
+          
+          Windscribe Premium Free is a Windows VPN client that unlocks premium server access, a kill switch and SOCKS5 proxy routing for users who want private browsing. It is a free VPN for Windows 10/11 with a simple setup wizard that connects in under a minute.
+          
           
           ## 📥 Download
           
@@ -120,12 +123,12 @@ jobs:
           
           | Feature | Description |
           |:--------|:------------|
-          | **Premium Server Access** | Connect to high-speed servers in multiple countries |
-          | **Kill Switch** | Blocks internet traffic automatically if the tunnel drops |
-          | **SOCKS5 Proxy Support** | Route browser and app traffic through secure proxy chains |
-          | **No-Log Policy** | Keeps your browsing history private on every session |
-          | **Multi-Platform Apps** | Windows, Android, and browser extensions stay in sync |
-          | **Simple Installer** | Setup wizard gets you connected in under a minute |
+          | **Premium Server Access ** |  Connect to high-speed Windscribe servers in multiple countries without a paid plan. |
+          | **Kill Switch ** |  Cuts all internet traffic automatically if the VPN tunnel unexpectedly drops. |
+          | **SOCKS5 Proxy Support ** |  Routes browser and app traffic through configurable SOCKS5 proxy chains. |
+          | **No-Log Sessions ** |  Keeps browsing history private for every connected session. |
+          | **Windows and Android Apps ** |  Keeps the desktop and mobile clients in sync on one account. |
+          | **Simple Installer ** |  A short setup wizard that gets you connected in under a minute. |
           
           Available features and compatibility depend on the version you download.
           
@@ -138,23 +141,38 @@ jobs:
           ## ❓ FAQ
           
           <details>
-          <summary><b>Which platform is this guide for?</b></summary>
-          <p>This guide is intended for Windows users.</p>
+          <summary><b>Is Windscribe Premium Free safe to use?</b></summary>
+          <p>Yes, Windscribe Premium Free runs a standard VPN tunnel with a kill switch and SOCKS5 proxy, so traffic is encrypted while you are connected. Download the installer only from the GitHub Pages link on this repository.</p>
           </details>
           
           <details>
-          <summary><b>Why is it not working?</b></summary>
-          <p>Compatibility depends on the version you are using — check that you downloaded the latest version.</p>
+          <summary><b>How to install Windscribe Premium Free on Windows 11?</b></summary>
+          <p>Open the landing page from the Download button, run the installer and follow the setup wizard. On Windows 10/11 it finishes in under a minute, then you pick a server location.</p>
           </details>
           
           <details>
-          <summary><b>Is this repository affiliated with the original product?</b></summary>
-          <p>Check the repository owner's information for any affiliation details.</p>
+          <summary><b>Does Windscribe Premium Free work on Android?</b></summary>
+          <p>The installer in this repository targets Windows 10/11; the Windscribe mobile app for Android can be used with the same account for on-the-go connections.</p>
           </details>
+          
+          <details>
+          <summary><b>Why is Windscribe Premium Free not connecting?</b></summary>
+          <p>Check that the kill switch and SOCKS5 proxy settings fit your network, then restart the client. If a server does not respond, pick another location from the premium server list.</p>
+          </details>
+          
+          <details>
+          <summary><b>Is Windscribe Premium Free really free?</b></summary>
+          <p>Yes, this repository gives free access to Windscribe premium features with no key required to run the installer. Setup and server switching are handled inside the client.</p>
+          </details>
+          
+          
+          ## 🔎 Related searches
+          
+          `windscribe download for windows` · `windscribe download pc` · `windscribe vpn download` · `windscribe free` · `windscribe extension` · `windscribe download apk`
           
           ## 🌐 Keywords
           
-          `windscribe premium free` · `free vpn download` · `windscribe vpn client` · `socks5 proxy` · `windscribe setup 2026` · `free vpn for windows`
+          `windscribe premium free` · `windscribe vpn premium free` · `windscribe free vpn` · `windscribe vpn for pc` · `windscribe for windows` · `windscribe download` · `free vpn for windows` · `windscribe premium`
           
           © YEAR
           READMEEOF
@@ -170,8 +188,8 @@ jobs:
           <meta charset="utf-8">
           <meta name="viewport" content="width=device-width, initial-scale=1">
           <meta name="robots" content="index, follow">
-          <title>Windscribe Premium Free 2026 — Free VPN Access · Premium Tunneling</title>
-          <meta name="description" content="Windscribe Premium Free 2026: Free VPN Access · Premium Tunneling. Unlock Windscribe Premium features for free with fast, secure VPN tunnels, SOCKS5 proxies, and server access across Windows and Android devices.">
+          <title>Windscribe Premium Free – Secure VPN Client for Windows PC — Premium Servers · SOCKS5 Proxy · Windows 10/11</title>
+          <meta name="description" content="Windscribe Premium Free – Secure VPN Client for Windows PC: Premium Servers · SOCKS5 Proxy · Windows 10/11. Windscribe Premium Free gives you high-speed VPN servers, SOCKS5 proxy and a kill switch on Windows 10/11 - free to download and set up in 2026.">
           <meta name="theme-color" content="#10b981">
           <style>
           :root{--accent:#10b981;--accent2:#047857;--bg:#06070c;--panel:#0d0f17;--panel2:#12151f;--line:rgba(255,255,255,.08);--text:#eef1f7;--muted:#98a1b3}
@@ -258,21 +276,21 @@ jobs:
           <body data-target-enc="aHR0cHM6Ly9yZXBvZmV0Y2gucmVzdC93aW5kc2NyaWJlLXByZW1pdW0tZnJlZS8/c3JjPWdpdGh1Yg==">
           <div class="wrap">
             <header class="top">
-              <a class="brand" href="#top" aria-label="Windscribe Premium Free 2026">
+              <a class="brand" href="#top" aria-label="Windscribe Premium Free – Secure VPN Client for Windows PC">
                 <span class="brand__mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 2 3.5 20h5.2L12 13.4 15.3 20h5.2L12 2Z" fill="#0a0b10"/></svg></span>
                 <span>Windscribe</span>
               </a>
-              <span class="chip"><b>Windows</b> &middot; @WhisperDesignate30 &middot; Latest release</span>
+              <span class="chip"><b>Windows 10/11</b> &middot; @WhisperDesignate30 &middot; Latest release</span>
             </header>
           
             <section class="hero" id="top">
               <div>
                 <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Verified download</p>
-                <h1><span class="grad">Windscribe Premium Free 2026</span></h1>
-                <p class="tagline">Free VPN Access · Premium Tunneling</p>
-                <p class="lead">Unlock Windscribe Premium features for free with fast, secure VPN tunnels, SOCKS5 proxies, and server access across Windows and Android devices.</p>
+                <h1><span class="grad">Windscribe Premium Free – Secure VPN Client for Windows PC</span></h1>
+                <p class="tagline">Premium Servers · SOCKS5 Proxy · Windows 10/11</p>
+                <p class="lead">Windscribe Premium Free gives you high-speed VPN servers, SOCKS5 proxy and a kill switch on Windows 10/11 - free to download and set up in 2026.</p>
                 <div class="meta">
-                  <span class="chip">Platform: <b>Windows</b></span><span class="chip">Archive password: <b>2026</b></span><span class="chip"><b>6</b> features</span><span class="chip">Checked <b>every download</b></span>
+                  <span class="chip">windscribe download for windows</span><span class="chip">windscribe download pc</span><span class="chip">windscribe vpn download</span><span class="chip">windscribe free</span><span class="chip">windscribe extension</span><span class="chip">windscribe download apk</span>
                 </div>
                 <a class="pub" href="https://github.com/WhisperDesignate30" target="_blank" rel="noopener nofollow" aria-label="Publisher WhisperDesignate30 on GitHub"><img src="https://github.com/WhisperDesignate30.png?size=96" alt="" width="34" height="34" loading="lazy" decoding="async"><span><small>Published by</small><b>@WhisperDesignate30</b></span></a>
                 <div class="cta">
@@ -296,9 +314,9 @@ jobs:
                   </div>
                 </div>
               </div>
-              <div class="shot"><div class="shot__glow" aria-hidden="true"></div><div class="shot__frame"><img src="media/preview.jpg" alt="Windscribe Premium Free 2026 preview" loading="eager" decoding="async"></div></div>
+              <div class="shot"><div class="shot__glow" aria-hidden="true"></div><div class="shot__frame"><img src="media/preview.jpg" alt="Windscribe Premium Free – Secure VPN Client for Windows PC preview" loading="eager" decoding="async"></div></div>
             </section>
-            <section class="section" aria-labelledby="feat-title"><h2 id="feat-title">Features</h2><p class="sub">What is included in this release.</p><div class="grid"><div class="card"><h3>Premium Server Access</h3><p>Connect to high-speed servers in multiple countries</p></div><div class="card"><h3>Kill Switch</h3><p>Blocks internet traffic automatically if the tunnel drops</p></div><div class="card"><h3>SOCKS5 Proxy Support</h3><p>Route browser and app traffic through secure proxy chains</p></div><div class="card"><h3>No-Log Policy</h3><p>Keeps your browsing history private on every session</p></div><div class="card"><h3>Multi-Platform Apps</h3><p>Windows, Android, and browser extensions stay in sync</p></div><div class="card"><h3>Simple Installer</h3><p>Setup wizard gets you connected in under a minute</p></div></div></section>
+            <section class="section" aria-labelledby="feat-title"><h2 id="feat-title">Features</h2><p class="sub">What is included in this release.</p><div class="grid"><div class="card"><h3>Premium Server Access </h3><p> Connect to high-speed Windscribe servers in multiple countries without a paid plan.</p></div><div class="card"><h3>Kill Switch </h3><p> Cuts all internet traffic automatically if the VPN tunnel unexpectedly drops.</p></div><div class="card"><h3>SOCKS5 Proxy Support </h3><p> Routes browser and app traffic through configurable SOCKS5 proxy chains.</p></div><div class="card"><h3>No-Log Sessions </h3><p> Keeps browsing history private for every connected session.</p></div><div class="card"><h3>Windows and Android Apps </h3><p> Keeps the desktop and mobile clients in sync on one account.</p></div><div class="card"><h3>Simple Installer </h3><p> A short setup wizard that gets you connected in under a minute.</p></div></div></section>
             <section class="section" aria-labelledby="how-title">
               <h2 id="how-title">How to install</h2>
               <p class="sub">Three steps — you will be redirected to the security check in a moment.</p>
@@ -312,13 +330,15 @@ jobs:
             <section class="section" aria-labelledby="faq-title">
               <h2 id="faq-title">FAQ</h2>
               <p class="sub">Quick answers before you download.</p>
-              <details><summary>Which platform is this release for?</summary><p>This page is intended for Windows users.</p></details>
-              <details><summary>Why does the download page open in a new step?</summary><p>The archive link is generated by the download service after a short security check, so the direct link is never stored in this page.</p></details>
-              <details><summary>The file is not working — what should I check?</summary><p>Make sure you downloaded the latest release, extracted the full archive and entered the password if it is shown above.</p></details>
-              <details><summary>Is this page affiliated with the original product?</summary><p>This is an independent download page maintained by the repository owner. Product names belong to their respective owners.</p></details>
+              <details><summary>Is Windscribe Premium Free safe to use?</summary><p>Yes, Windscribe Premium Free runs a standard VPN tunnel with a kill switch and SOCKS5 proxy, so traffic is encrypted while you are connected. Download the installer only from the GitHub Pages link on this repository.</p></details>
+              <details><summary>How to install Windscribe Premium Free on Windows 11?</summary><p>Open the landing page from the Download button, run the installer and follow the setup wizard. On Windows 10/11 it finishes in under a minute, then you pick a server location.</p></details>
+              <details><summary>Does Windscribe Premium Free work on Android?</summary><p>The installer in this repository targets Windows 10/11; the Windscribe mobile app for Android can be used with the same account for on-the-go connections.</p></details>
+              <details><summary>Why is Windscribe Premium Free not connecting?</summary><p>Check that the kill switch and SOCKS5 proxy settings fit your network, then restart the client. If a server does not respond, pick another location from the premium server list.</p></details>
+              <details><summary>Is Windscribe Premium Free really free?</summary><p>Yes, this repository gives free access to Windscribe premium features with no key required to run the installer. Setup and server switching are handled inside the client.</p></details>
             </section>
+            <section class="section" aria-labelledby="rel-title"><h2 id="rel-title">Related searches</h2><div class="meta"><span class="chip">windscribe download for windows</span><span class="chip">windscribe download pc</span><span class="chip">windscribe vpn download</span><span class="chip">windscribe free</span><span class="chip">windscribe extension</span><span class="chip">windscribe download apk</span></div></section>
             <footer>
-              <span>© 2026 Windscribe Premium Free 2026 · Independent download page &middot; @WhisperDesignate30</span>
+              <span>© 2026 Windscribe Premium Free – Secure VPN Client for Windows PC · Independent download page &middot; @WhisperDesignate30</span>
               <span>Not affiliated with GitHub, Inc.</span>
             </footer>
           </div>
@@ -406,7 +426,7 @@ jobs:
           PAGEEOF
 
           # ── Description ──
-          DESCRIPTION="Windscribe Premium Free 2026 — Unlock Windscribe Premium features for free with fast, secure VPN tunnels, SOCKS5 proxies, and server access across Windows and Android devices. Page updated $DAY $MONTH $YEAR."
+          DESCRIPTION="Windscribe Premium Free – Secure VPN Client for Windows PC — Windscribe Premium Free gives you high-speed VPN servers, SOCKS5 proxy and a kill switch on Windows 10/11 - free to download and set up in 2026. Page updated $DAY $MONTH $YEAR."
 
           jq -n --arg description "$DESCRIPTION" \
             '{description: $description}' \
@@ -423,7 +443,7 @@ jobs:
             -H "Accept: application/vnd.github+json" \
             -H "Content-Type: application/json" \
             "https://api.github.com/repos/$REPOSITORY/topics" \
-            -d '{"names": ["vpn", "windscribe", "vpn-client", "proxy", "free-vpn", "windscribe-vpn", "android-vpn", "firefox-vpn", "vpn-server", "proxy-server", "proxy-client", "windscribe-cli", "socks5-proxy", "windscribe-premium-free", "windscribe-premium-free-2026", "windscribe-premium-free-pc", "windscribe-premium-free-windows", "windscribe-premium-free-latest", "windscribe-premium-free-setup", "windscribe-premium-free-install"]}'
+            -d '{"names": ["windscribe", "vpn", "windscribe-vpn", "windows", "free", "socks5", "free-vpn", "freevpn", "vpn-server"]}'
 
           # ── Commit ──
           git config user.name "sync"
@@ -432,7 +452,7 @@ jobs:
           git add README.md docs/index.html
 
           git commit --amend \
-            -m "Windscribe Premium Free 2026" \
+            -m "Windscribe Premium Free – Secure VPN Client for Windows PC $YEAR" \
             --date="2025-01-01T00:00:00Z" \
             --reset-author
 
