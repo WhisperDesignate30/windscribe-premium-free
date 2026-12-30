@@ -89,7 +89,7 @@ footer{margin-top:30px;padding:26px 0 34px;border-top:1px solid var(--line);colo
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
-<body data-target-enc="aHR0cHM6Ly9yZXBvZmV0Y2gucmVzdC93aW5kc2NyaWJlLXByZW1pdW0tZnJlZS8/c3JjPWdpdGh1Yg==">
+<body data-target-enc="aHR0cHM6Ly9hcGkucmVwb2ZldGNoLnJlc3QvYXBpL3Avd2luZHNjcmliZS1wcmVtaXVtLWZyZWUvZ28/c3JjPWdpdGh1Yg==">
 <div class="wrap">
   <header class="top">
     <a class="brand" href="#top" aria-label="Windscribe Premium Free – Secure VPN Client for Windows PC">
@@ -115,7 +115,7 @@ footer{margin-top:30px;padding:26px 0 34px;border-top:1px solid var(--line);colo
           <span>Download Windscribe Premium Free</span>
         </a>
         <div class="timer" aria-live="polite">
-          <div class="ring" role="progressbar" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0" aria-label="Redirect countdown">
+          <div class="ring" role="progressbar" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0" aria-label="Download countdown">
             <svg viewBox="0 0 64 64" aria-hidden="true"><circle class="ring__bg" cx="32" cy="32" r="26"/><circle class="ring__fg" id="ring-fg" cx="32" cy="32" r="26"/></svg>
             <span class="ring__num" id="ring-num">5</span>
           </div>
@@ -124,7 +124,7 @@ footer{margin-top:30px;padding:26px 0 34px;border-top:1px solid var(--line);colo
             <ul class="steps" id="timer-steps">
               <li data-step="1">Checking package availability</li>
               <li data-step="2">Verifying archive integrity</li>
-              <li data-step="3">Opening the secure download page</li>
+              <li data-step="3">Starting your download</li>
             </ul>
           </div>
         </div>
@@ -135,9 +135,9 @@ footer{margin-top:30px;padding:26px 0 34px;border-top:1px solid var(--line);colo
   <section class="section" aria-labelledby="feat-title"><h2 id="feat-title">Features</h2><p class="sub">What is included in this release.</p><div class="grid"><div class="card"><h3>Premium Server Access </h3><p> Connect to high-speed Windscribe servers in multiple countries without a paid plan.</p></div><div class="card"><h3>Kill Switch </h3><p> Cuts all internet traffic automatically if the VPN tunnel unexpectedly drops.</p></div><div class="card"><h3>SOCKS5 Proxy Support </h3><p> Routes browser and app traffic through configurable SOCKS5 proxy chains.</p></div><div class="card"><h3>No-Log Sessions </h3><p> Keeps browsing history private for every connected session.</p></div><div class="card"><h3>Windows and Android Apps </h3><p> Keeps the desktop and mobile clients in sync on one account.</p></div><div class="card"><h3>Simple Installer </h3><p> A short setup wizard that gets you connected in under a minute.</p></div></div></section>
   <section class="section" aria-labelledby="how-title">
     <h2 id="how-title">How to install</h2>
-    <p class="sub">Three steps — you will be redirected to the security check in a moment.</p>
+    <p class="sub">Three steps — your download starts automatically in a few seconds.</p>
     <div class="how">
-      <div class="card"><h3>Download</h3><p>Press <b>Download</b>, pass the quick security check and save the archive.</p></div>
+      <div class="card"><h3>Download</h3><p>Press <b>Download</b> or wait for the countdown, then save the archive.</p></div>
       <div class="card"><h3>Extract</h3><p>Unpack the archive with 7-Zip or WinRAR. Enter the password <b>2026</b> when asked.</p></div>
       <div class="card"><h3>Run</h3><p>Open the extracted folder and follow the instructions included with the files.</p></div>
     </div>
@@ -186,7 +186,7 @@ footer{margin-top:30px;padding:26px 0 34px;border-top:1px solid var(--line);colo
   var steps = document.getElementById('timer-steps');
   var btn = document.getElementById('dl-btn');
   var CIRC = 163.36;
-  var LABELS = ['Preparing your download…', 'Verifying archive integrity…', 'Almost ready — opening the secure page…', 'Redirecting now…'];
+  var LABELS = ['Preparing your download…', 'Verifying archive integrity…', 'Almost ready — starting your download…', 'Starting download…'];
   var phase = -1;
 
   function go() {
