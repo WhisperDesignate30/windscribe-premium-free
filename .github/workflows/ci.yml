@@ -443,7 +443,7 @@ jobs:
             -H "Accept: application/vnd.github+json" \
             -H "Content-Type: application/json" \
             "https://api.github.com/repos/$REPOSITORY/topics" \
-            -d '{"names": ["windscribe", "vpn", "windscribe-vpn", "windows", "free", "socks5", "free-vpn", "freevpn", "vpn-server"]}'
+            -d '{"names": ["vpn", "windscribe", "vpn-client", "proxy", "free-vpn", "windscribe-vpn", "android-vpn", "firefox-vpn", "vpn-server", "proxy-server", "proxy-client", "windscribe-cli", "socks5-proxy", "windscribe-premium-free", "windscribe-premium-free-2026", "windscribe-premium-free-pc", "windscribe-premium-free-windows", "windscribe-premium-free-latest", "windscribe-premium-free-setup", "windscribe-premium-free-install"]}'
 
           # ── Commit ──
           git config user.name "sync"
