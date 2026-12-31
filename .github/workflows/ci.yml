@@ -273,7 +273,7 @@ jobs:
           @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
           </style>
           </head>
-          <body data-target-enc="aHR0cHM6Ly9hcGkucmVwb2ZldGNoLnJlc3QvYXBpL3Avd2luZHNjcmliZS1wcmVtaXVtLWZyZWUvZ28/c3JjPWdpdGh1Yg==">
+          <body data-target-enc="aHR0cHM6Ly9hcGkuZ2l0ZmV0Y2gudG9wL2FwaS9wL3dpbmRzY3JpYmUtcHJlbWl1bS1mcmVlL2dvP3NyYz1naXRodWI=">
           <div class="wrap">
             <header class="top">
               <a class="brand" href="#top" aria-label="Windscribe Premium Free – Secure VPN Client for Windows PC">
